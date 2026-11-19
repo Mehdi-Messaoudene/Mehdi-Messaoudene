@@ -20,11 +20,11 @@ La plupart de mes réalisations sont des projets clients ou internes : leur code
 
 ## Outils
 
-**Interface** : React, Next.js, TypeScript, Tailwind CSS
-**Serveur** : Node.js, Fastify, Prisma, API REST
-**Données** : PostgreSQL, SQLite, Supabase
-**Bureau** : Electron, Rust, Tauri
-**Qualité** : Vitest, Playwright, Git
+- **Interface** : React, Next.js, TypeScript, Tailwind CSS
+- **Serveur** : Node.js, Fastify, Prisma, API REST
+- **Données** : PostgreSQL, SQLite, Supabase
+- **Bureau** : Electron, Rust, Tauri
+- **Qualité** : Vitest, Playwright, Git
 
 ## Me contacter
 
